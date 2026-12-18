@@ -1,127 +1,186 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=E9DDFB:DFEAFB:F8DFE8&height=200&section=header&text=Tanisha%20Adari&fontSize=48&fontColor=554B68&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%2FML%20%7C%20Generative%20AI&descAlignY=60&descSize=16)
+\<!-- PASTEL DEVELOPER PORTFOLIO -->
 
-<div align="center">
+\<div align="center">
 
-### Hello, I'm Tanisha! 👋
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:E9DDFB,50\:DDEBFA,100\:F8DFE8&height=210&section=header&text=Tanisha%20Adari&fontSize=52&fontColor=554B68&fontAlignY=38&desc=Software%20Development%20%7C%20AI%2FML%20%7C%20Generative%20AI&descSize=17&descAlignY=60&descColor=655A75](https://capsule-render.vercel.app/api?type=waving\&color=0\:E9DDFB,50\:DDEBFA,100\:F8DFE8\&height=210\&section=header\&text=Tanisha%20Adari\&fontSize=52\&fontColor=554B68\&fontAlignY=38\&desc=Software%20Development%20%7C%20AI%2FML%20%7C%20Generative%20AI\&descSize=17\&descAlignY=60\&descColor=655A75)" width="100%" alt="Tanisha Adari pastel gradient banner"/>
 
-**Software Developer | AI/ML | Generative AI | Full-Stack Development**
+\<br/>
 
-A Computer Science graduate passionate about building intelligent applications, exploring emerging technologies, and creating meaningful digital experiences.
+# Hi, I'm Tanisha! 🌷
 
-[![Profile Views](https://komarev.com/ghpvc/?username=TanishaAdari&style=flat&color=d8c6ed)](https://github.com/TanishaAdari)
+### Software Developer | AI/ML | Generative AI | Full-Stack Development
 
-</div>
+A Computer Science graduate who enjoys building applications, exploring intelligent technologies, and creating practical solutions through code.
+
+
+
+\</div>
 
 ---
 
-## 🌷 About Me
+## 🌸 About Me
 
-- 🎓 Computer Science Engineering graduate (2026).
-- 💻 Interested in Software Development, Full-Stack Development and Web Technologies.
+- 🎓 Computer Science Engineering graduate, 2026.
+- 💻 Interested in software engineering, web development and full-stack applications.
 - 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI.
-- 🔍 Enjoy solving problems and building practical applications.
-- 🌱 Always learning, experimenting and improving my technical skills.
-- ✨ Interested in turning ideas into useful and user-friendly products.
+- 🧩 Enjoy building practical applications and solving technical problems.
+- 🌱 Always learning and improving my development skills.
+- ✨ Passionate about creating useful and user-friendly digital experiences.
 
-## 🛠️ Tech Stack
+---
 
-**Programming & Web Development**
+## 🧩 Technologies & Tools
 
-![Python](https://img.shields.io/badge/Python-DDE9F8?style=flat-square&logo=python&logoColor=3776AB)
-![JavaScript](https://img.shields.io/badge/JavaScript-FCECC9?style=flat-square&logo=javascript&logoColor=B8860B)
-![HTML5](https://img.shields.io/badge/HTML5-FADBD0?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-DCE8FA?style=flat-square&logo=css3&logoColor=1572B6)
-![React](https://img.shields.io/badge/React-D8F0F5?style=flat-square&logo=react&logoColor=149ECA)
-![TypeScript](https://img.shields.io/badge/TypeScript-DFE8FA?style=flat-square&logo=typescript&logoColor=3178C6)
-![Tailwind](https://img.shields.io/badge/Tailwind-DCF1ED?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+**Languages & Frontend**
 
-**AI / Machine Learning**
+\<p> \<img src="[https://skillicons.dev/icons?i=python,js,html,css,react,ts,tailwind&theme=light](https://skillicons.dev/icons?i=python,js,html,css,react,ts,tailwind\&theme=light)" alt="Programming and frontend technologies"/> \</p>
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FCE8D2?style=flat-square&logo=tensorflow&logoColor=FF6F00)
-![Keras](https://img.shields.io/badge/Keras-F9DDE3?style=flat-square&logo=keras&logoColor=D00000)
-![OpenCV](https://img.shields.io/badge/OpenCV-E2E6F7?style=flat-square&logo=opencv&logoColor=5C6BC0)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-EFE4D5?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+**AI & Machine Learning**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,sklearn&theme=light](https://skillicons.dev/icons?i=tensorflow,opencv,sklearn\&theme=light)" alt="AI and machine learning technologies"/>
+\</p>
 
 **Backend & Database**
 
-![Flask](https://img.shields.io/badge/Flask-EAEAEA?style=flat-square&logo=flask&logoColor=333333)
-![FastAPI](https://img.shields.io/badge/FastAPI-DDF1E8?style=flat-square&logo=fastapi&logoColor=009688)
-![MySQL](https://img.shields.io/badge/MySQL-DCE9F4?style=flat-square&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E1E7F5?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Node.js](https://img.shields.io/badge/Node.js-DDEDDC?style=flat-square&logo=nodedotjs&logoColor=339933)
+\<p>
+\<img src="[https://skillicons.dev/icons?i=flask,fastapi,nodejs,express,mysql,postgres&theme=light](https://skillicons.dev/icons?i=flask,fastapi,nodejs,express,mysql,postgres\&theme=light)" alt="Backend and database technologies"/>
+\</p>
 
-**Tools & Platforms**
+**Development Tools**
 
-![Git](https://img.shields.io/badge/Git-F9E0D8?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-E8E4EF?style=flat-square&logo=github&logoColor=333333)
-![Figma](https://img.shields.io/badge/Figma-F5E1EA?style=flat-square&logo=figma&logoColor=F24E1E)
-![VS Code](https://img.shields.io/badge/VS%20Code-DDEAF5?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-
-## 💜 Featured Projects
-
-### 1. Retinal Disease Detection
-AI-powered retinal disease classification system using deep learning and computer vision.
-
-**Technologies:** Python · TensorFlow · Keras · EfficientNetB3 · Flask · OpenCV
-
-[View Repository](https://github.com/TanishaAdari/Retinal-Disease-Detection)
-
-### 2. AI Code Reviewer
-AI-powered code review application that analyzes source code, identifies potential bugs and security issues, and provides improvement suggestions.
-
-**Technologies:** Python · FastAPI · Google Gemini
-
-[View Repository](https://github.com/TanishaAdari/AI-Code-Reviewer)
-
-### 3. AI Agent Workflow Builder
-An AI agent workflow builder featuring customizable workflows, triggers and AI-powered automation.
-
-[View Repository](https://github.com/TanishaAdari/ai-agent-workflow-builder)
-
-### 4. Task Manager API
-A backend API assignment featuring unit testing, integration testing, bug fixes and feature implementation.
-
-**Technologies:** Node.js · Express · Jest · Supertest
-
-[View Repository](https://github.com/TanishaAdari/Take-Home-Assignment-The-Untested-API)
-
-### 5. Dashboard Application
-A modern dashboard application with customizable widgets, category-based organization and interactive UI elements.
-
-**Technologies:** React · TypeScript · Vite · Tailwind CSS
-
-[View Repository](https://github.com/TanishaAdari/Dashboard-Page)
-
-### 6. Frontend Projects
-- [Restaurant Website](https://github.com/TanishaAdari/Restaurant-)
-- [Health & Hygiene Website](https://github.com/TanishaAdari/Health-Hygiene)
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TanishaAdari&show_icons=true&theme=catppuccin_latte&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanishaAdari&layout=compact&theme=catppuccin_latte&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=TanishaAdari&theme=catppuccin_latte&hide_border=true)
-
-</div>
-
-## 🌸 Let's Connect
-
-I'm always interested in connecting with people, learning new technologies and exploring exciting opportunities.
-
-[![GitHub](https://img.shields.io/badge/GitHub-TanishaAdari-E9DDFB?style=for-the-badge&logo=github&logoColor=554B68)](https://github.com/TanishaAdari)
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,figma,vscode,docker&theme=light](https://skillicons.dev/icons?i=git,github,figma,vscode,docker\&theme=light)" alt="Development tools"/>
+\</p>
 
 ---
 
-<div align="center">
+## ✨ Featured Projects
 
-**Thanks for visiting my profile! 💜**
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-*Learning. Building. Growing.*
+### 👁️ Retinal Disease Detection
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=E9DDFB:DFEAFB:F8DFE8&height=100&section=footer)
+An AI-powered system that validates retinal images and classifies multiple retinal conditions using deep learning.
 
-</div>
+**Tech Stack**
+
+Python · TensorFlow · Keras · EfficientNetB3 · Flask · OpenCV
+
+[Explore Repository →](https://github.com/TanishaAdari/Retinal-Disease-Detection)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🤖 AI Code Reviewer
+
+An AI-powered code review application that analyzes source code, identifies potential bugs and security issues, and suggests improvements.
+
+**Tech Stack**
+
+Python · FastAPI · Google Gemini
+
+[Explore Repository →](https://github.com/TanishaAdari/AI-Code-Reviewer)
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### ⚙️ AI Agent Workflow Builder
+
+A workflow builder featuring customizable workflows, triggers and AI-powered automation.
+
+**Focus**
+
+AI Agents · Workflow Automation · Web Development
+
+[Explore Repository →](https://github.com/TanishaAdari/ai-agent-workflow-builder)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🔧 Task Manager API
+
+A backend API assignment featuring unit tests, integration tests, bug fixes and feature implementation.
+
+**Tech Stack**
+
+Node.js · Express · Jest · Supertest
+
+[Explore Repository →](https://github.com/TanishaAdari/Take-Home-Assignment-The-Untested-API)
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 📊 Dashboard Application
+
+A modern dashboard with customizable widgets, category-based organization and interactive UI elements.
+
+**Tech Stack**
+
+React · TypeScript · Vite · Tailwind CSS
+
+[Explore Repository →](https://github.com/TanishaAdari/Dashboard-Page)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🎨 Frontend Projects
+
+A collection of website design and frontend development projects.
+
+- [Restaurant Website](https://github.com/TanishaAdari/Restaurant-)
+- [Health & Hygiene Website](https://github.com/TanishaAdari/Health-Hygiene)
+
+**Focus**
+
+HTML · CSS · JavaScript
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 🌱 Currently Exploring
+
+- Artificial Intelligence and Machine Learning
+- Generative AI and AI-powered applications
+- Full-Stack Development
+- Backend Engineering and API Development
+- Building better user experiences
+
+---
+
+## 📈 My GitHub Journey
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=TanishaAdari&bg_color=F8F4FC&color=77658F&line=B69BD8&point=E59DB6&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=TanishaAdari\&bg_color=F8F4FC\&color=77658F\&line=B69BD8\&point=E59DB6\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" width="100%" alt="GitHub contribution activity graph"/>
+
+\</div>
+
+---
+
+## 💌 Let's Connect
+
+I'm always happy to connect, collaborate, learn and explore interesting opportunities in software development and AI.
+
+\<div align="center">
+
+
+
+\<br/>
+
+**Thanks for visiting my profile!**
+
+*Learning · Building · Growing* 🌷
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:E9DDFB,50\:DDEBFA,100\:F8DFE8&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:E9DDFB,50\:DDEBFA,100\:F8DFE8\&height=110\&section=footer)" width="100%" alt="Pastel gradient footer"/>
+
+\</div>
